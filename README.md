@@ -8,6 +8,6 @@
 
 Open wallet infrastructure for users who want control, not just custody.
 
-[Website](https://salmonwallet.io) · [Web Wallet](https://v2.salmonwallet.io) · [X](https://x.com/salmonwallet) · [Medium](https://medium.com/@salmonwallet)
+[Website](https://salmonwallet.io) · [X](https://x.com/salmonwallet) · [Medium](https://medium.com/@salmonwallet)
 
 </div>
