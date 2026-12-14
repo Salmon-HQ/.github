@@ -28,9 +28,9 @@ Wallets shape how people access applications, sign transactions, manage assets, 
 | --- | --- | --- |
 | Web | Available | [Open Web Wallet](https://v2.salmonwallet.io) |
 | Browser extension | Available | [Chrome Web Store](https://chromewebstore.google.com/detail/salmon-wallet/ejbidfepgijlcgahbmbckmnaljagjoll) |
-| Android | Available *(Beta)* | [Google Play](https://play.google.com/store/apps/details?id=io.salmonwallet.app) |
+| Android | Available | [Google Play](https://play.google.com/store/apps/details?id=io.salmonwallet.app) |
 | iOS | Available | [AppStore](https://apps.apple.com/ar/app/salmon-open-wallet/id6799740991) |
-| Seeker | Coming soon | — |
+| Seeker | Available | Check on dApp Store |
 
 
 ## Build with us
